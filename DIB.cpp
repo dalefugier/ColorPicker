@@ -318,7 +318,7 @@ void CDIB::Expand(int nXDest, int nYDest, int xRatio, int yRatio, CDIB& dibSrc, 
   yErr = nDHeight % yRatio;
 
   unsigned char *buffer, *srcPtr, *destPtr, *ptr;
-  int i, j, k;
+  int i = 0, j = 0, k = 0;
 
   buffer = (unsigned char *)malloc(nDWidth + 20);
   if (!buffer) return;
@@ -771,7 +771,7 @@ BOOL CDIB::SwitchPalette(CDIB& dib)
 
 int CDIB::ClosestColor(RGBQUAD *pRgb)
 {
-  unsigned int dist = BIG_DISTANCE, i, d, c;
+  unsigned int dist = BIG_DISTANCE, i = 0, d = 0, c = 0;
   RGBQUAD *pQuad = m_pRGB;
   int pSize = GetPaletteSize();
   for (i = 0; i < (unsigned int)pSize; i++)
